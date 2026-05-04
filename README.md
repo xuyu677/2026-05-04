@@ -28,6 +28,12 @@
 
 直接在瀏覽器中開啟 `slide-puzzle.html` 即可遊玩。
 
+## 技術細節
+
+- 純 HTML/CSS/JS，無需後端
+- 使用 CSS Grid 布局
+- JavaScript 实现 Fisher-Yates 洗牌算法
+
 ---
 
 ## 修改紀錄
